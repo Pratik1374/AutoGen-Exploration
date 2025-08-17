@@ -5,3 +5,8 @@ openai
 tiktoken
 asyncio
 dotenv
+newsapi-python
+wikipedia
+praw
+streamlit
+nest-asyncio
